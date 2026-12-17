@@ -1,3 +1,4 @@
+import { MonitoramentoLink } from "@/components/9fit/MonitoramentoLink";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useAthleteId } from "@/hooks/useAthleteId";
@@ -159,6 +160,7 @@ export default function NineFitHub() {
 
 
       {/* 2. FLOATING METRICS — glass sensors */}
+      <div className="px-4 mt-4"><MonitoramentoLink /></div>
       <HubFloatingMetrics />
 
       {/* 2.5 QUICK MOOD INPUT — fecha core loop */}
